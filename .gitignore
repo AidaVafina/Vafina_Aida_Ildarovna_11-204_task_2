@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.dump/
+dump/
+output/
+index.txt
+lemmas.txt
+pages.zip
+pages.tar.gz
+report.txt
